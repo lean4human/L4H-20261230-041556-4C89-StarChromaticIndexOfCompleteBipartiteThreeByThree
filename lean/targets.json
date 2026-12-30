@@ -12,20 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "d36b6e0b6de257806e79d659bc8a76a4da996da96a2e529dabef08c42850711f",
-      "source": {
-        "revision": "7727bd34130bafee28584a0d71b16431d12c71be",
-        "path": "README.md",
-        "sha256": "fec59cad87421e66cc590c2b165121fb450100134f0476721b357977be82904b",
-        "authors": [
-          "Zdeněk Dvořák",
-          "Bojan Mohar",
-          "Robert Šámal"
-        ],
-        "locator": "Open Problem Garden 37271, discussion paragraph 2, second sentence, complete bipartite example",
-        "prior_credit": "Dvořák, Mohar and Šámal give the exact value at the end of Section 5. This identifies the graph despite the mismatched bracket in the Garden. The path and cycle convention follows the definition by @datdzrgb."
-      },
       "reading": {
         "en": {
           "statement": "The complete bipartite graph $K_{3,3}$ has star chromatic index exactly six. It admits a star edge coloring with six colors and none with five.",
@@ -37,7 +23,45 @@
           "title": "两侧各有三个顶点的完全二部图的星边色数",
           "value": "这个只有九条边的图为整个图类给出了六色下界。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "Nonexistence for five excludes every smaller palette by inclusion.",
+        "correspondence": {
+          "conclusion": "A six-color assignment exists and a five-color assignment does not. A smaller palette would embed into five.",
+          "correspondence": "The vertex types and edge types are finite. Distinct edge labels can have identical endpoints. A Boolean distinguishes the vertex classes and an ordered pair of indices selects one of nine edges.",
+          "definitions": "Each edge has two endpoints, and distinct incident edges must have different colors. In a proper coloring two colors on four consecutive edges must alternate. The two injective vertex sequences represent a path and a cycle separately.",
+          "hypotheses": "The two parts of the complete bipartite graph each have three vertices.",
+          "reviewer": "site-review-HdabJ7CnJ4vKAUVqhtjohcpoYmqJB8FFsOwsofnlMuA",
+          "scope": "The two parts of the complete bipartite graph each have three vertices.",
+          "source_statement": "The complete bipartite graph $K_{3,3}$ has star chromatic index exactly six. It admits a star edge coloring with six colors and none with five."
+        },
+        "dependencies": "Finite types, endpoint maps, cyclic arithmetic on Fin 4 and injective vertex lists.",
+        "domains": "The two parts of the complete bipartite graph each have three vertices.",
+        "evidence": {
+          "audit_sha256": "6fe954148f9d5cc56e65c7eb402204fd2c1c50566b2b415c23c721761b3d231c",
+          "owner_pull_request": 1,
+          "proposal_sha256": "b280dc2e3c8b0d1e6708a8038663ee2eca45d8f5c77825d2ffb1cc647f4288c0"
+        },
+        "nonvacuity": "The two classes give nine edges and six vertices.",
+        "preparer": "site-publication-7727bd34130bafee28584a0d71b16431d12c71be",
+        "reviewer": "site-review-HdabJ7CnJ4vKAUVqhtjohcpoYmqJB8FFsOwsofnlMuA",
+        "source_sha256": "fec59cad87421e66cc590c2b165121fb450100134f0476721b357977be82904b",
+        "target_digest": "d36b6e0b6de257806e79d659bc8a76a4da996da96a2e529dabef08c42850711f"
+      },
+      "source": {
+        "authors": [
+          "Zdeněk Dvořák",
+          "Bojan Mohar",
+          "Robert Šámal"
+        ],
+        "locator": "Open Problem Garden 37271, discussion paragraph 2, second sentence, complete bipartite example",
+        "path": "README.md",
+        "prior_credit": "Dvořák, Mohar and Šámal give the exact value at the end of Section 5. This identifies the graph despite the mismatched bracket in the Garden. The path and cycle convention follows the definition by @datdzrgb.",
+        "revision": "7727bd34130bafee28584a0d71b16431d12c71be",
+        "sha256": "fec59cad87421e66cc590c2b165121fb450100134f0476721b357977be82904b"
+      },
+      "state": "ready",
+      "target_digest": "d36b6e0b6de257806e79d659bc8a76a4da996da96a2e529dabef08c42850711f"
     }
   }
 }
