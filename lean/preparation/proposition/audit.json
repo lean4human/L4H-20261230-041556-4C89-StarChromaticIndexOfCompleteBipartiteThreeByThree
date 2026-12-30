@@ -1,0 +1,49 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Different vertices with the same local index still have distinct tags, and each ordered pair contributes one edge.",
+      "clause": "parts",
+      "conclusion": "The instantiated coloring test concerns precisely the nine edges of the complete bipartite graph with two parts of three.",
+      "definitions": "The two tags distinguish vertices across parts. The ordered pair of indices uniquely labels the corresponding cross edge.",
+      "dependencies": "The endpoint maps use the first and second coordinates with their separate tags before applying the general coloring definition.",
+      "hypotheses": "There are no loops or parallel edges, and each vertex meets the three labels from the other part.",
+      "nonvacuity": "All nine cross edges are present, and the graph has both four-edge paths and four-cycles.",
+      "quantifiers": "The vertex type has two tagged parts with three vertices each, and every ordered choice of one vertex per part supplies one edge.",
+      "scope_and_credit": "The last example in Section 5 of Dvorak, Mohar and Samal identifies both parts despite the literal bracket error in the Garden.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The replay checked eighteen incident pairs, thirty-six paths up to reversal and nine cycles up to reversal and rotation.",
+      "clause": "upper",
+      "conclusion": "The row-major entries zero, one, two, one, three, four, two, four, five satisfy every required constraint.",
+      "definitions": "The general properness and alternating four-edge tests are applied unchanged to this bipartite graph.",
+      "dependencies": "The replay enumerates distinct vertex sequences and resolves their edges and colors by the given endpoints.",
+      "hypotheses": "The graph is fixed. Every pair meeting at either tagged endpoint has to receive different colors.",
+      "nonvacuity": "The witness uses all six labels and passes both the path and the cycle tests on the graph itself.",
+      "quantifiers": "There exists a coloring from the six-label palette on all nine fixed edge labels.",
+      "scope_and_credit": "Dvorak, Mohar and Samal state the upper bound at the end of Section 5. The explicit coloring was checked independently.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Colorings with fewer than five labels are included, since the palette map does not require surjectivity.",
+      "clause": "lower",
+      "conclusion": "The exhaustive check excluded all eighteen thousand and two canonical colorings with the five-label palette.",
+      "definitions": "Every coloring can be relabeled by first occurrence, since only equality and inequality of labels matter.",
+      "dependencies": "A single check per class of first-occurrence labels preserves each incident inequality and opposite-edge equality.",
+      "hypotheses": "The replay treats each row-major edge position separately and allows all patterns with at most five labels.",
+      "nonvacuity": "The six-label witness confirms that a coloring is possible after increasing the same palette by one.",
+      "quantifiers": "The statement negates existence of any palette-five coloring on the same nine edges.",
+      "scope_and_credit": "The lower bound is proved in Section 5 by considering size-three matchings and singleton color classes. The replay checks it by a separate method.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "b280dc2e3c8b0d1e6708a8038663ee2eca45d8f5c77825d2ffb1cc647f4288c0",
+  "repository": "lean4human/L4H-20261230-041556-4C89-StarChromaticIndexOfCompleteBipartiteThreeByThree",
+  "reviewer_operation": "site-review-HdabJ7CnJ4vKAUVqhtjohcpoYmqJB8FFsOwsofnlMuA",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The two tagged parts fully specify the complete bipartite graph. The first conjunct supplies an admissible six-coloring, and the second conjunct excludes every five-coloring including those using fewer labels. The same properness, path and cycle rules apply in each conjunct.",
+  "source_digest": "fec59cad87421e66cc590c2b165121fb450100134f0476721b357977be82904b",
+  "target_id": "proposition"
+}
